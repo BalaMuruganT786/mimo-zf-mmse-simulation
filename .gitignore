@@ -1,0 +1,15 @@
+# MATLAB / Octave temporary & generated files
+*.asv
+*.m~
+*.autosave
+*.mat
+*.fig
+*.mex*
+*.slx.autosave
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
